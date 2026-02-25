@@ -12,3 +12,19 @@ body{
     background-color: blueviolet;
     margin-left: 40%;
 }
+.d1{
+    color: azure;
+    animation-name: in;
+    animation-duration: 8s;
+    animation-iteration-count: infinite;
+}
+@keyframes in{
+    0%{
+        color: aquamarine;
+    }
+    55%{
+        color: blanchedalmond;
+        margin-left: 100%;
+        margin-right: 65%;
+    }
+}
