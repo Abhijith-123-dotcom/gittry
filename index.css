@@ -3,4 +3,12 @@ header{
     height: 100px;
     background-color: rgb(162, 130, 156);
 }
- 
+body{
+    background-color: rgb(185, 54, 174);
+}
+.h2{
+    width: 270px;
+    height: 500px;
+    background-color: blueviolet;
+    margin-left: 40%;
+}
